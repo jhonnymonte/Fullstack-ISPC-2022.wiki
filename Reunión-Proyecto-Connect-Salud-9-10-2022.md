@@ -1,0 +1,1 @@
+Nos reunimos los desarrolladores, por via zoom, para trabajar sobre el diseño html y css del sitio web. Establecemos tareas para sprint 1 y asignamos.
