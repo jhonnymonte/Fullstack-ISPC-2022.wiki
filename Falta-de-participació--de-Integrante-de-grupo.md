@@ -1,0 +1,2 @@
+Como Scrum Master y ante las reglas definidas en el grupo en su comienzo, debo dejar asentado que el integrante Gonzalo Molina no ha participado en el desarrollo del Sprint 1. 
+Faltando el respeto ante quienes si cumplimos tareas en tiempo y forma.
