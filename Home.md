@@ -4,6 +4,6 @@ Somos un grupo de estudiantes del ISPC cohorte 2022 que realizamos un proyecto i
 
 [[Integrantes del Proyecto]]
 
-[[Ceremonias Scrum 2023]]
-
 [[Ceremonias Scrum 2022]]
+
+[[Ceremonias Scrum 2023]]
