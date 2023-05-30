@@ -2,6 +2,6 @@
 
 Somos un grupo de estudiantes del ISPC cohorte 2022 que realizamos un proyecto integrador de la carrera Técnico en Desarrollo Web y Aplicaciones Digitales. El proyecto consiste en un Sitio Web CONNECT SALUD de Cuidado de la Salud, Monitoreo de Peso, Información sobre hábitos saludables, recetas y suplementos dietarios.
 
-[[Integrantes del Proyecto 2023]]
+[[Integrantes del Proyecto]]
 
 [[Ceremonias Scrum]]
