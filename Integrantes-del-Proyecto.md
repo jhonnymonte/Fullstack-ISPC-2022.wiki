@@ -1,5 +1,5 @@
 A la fecha somos los siguientes integrantes:
-Lo conformamos:
+
 * Sanchez, Samira
 * Mingorance, Desirée (Scrum Master)
 * Montenegro, Jonathan
