@@ -1,9 +1,9 @@
 A la fecha somos los siguientes integrantes:
 
-* Sanchez, Samira
-* Mingorance, Desirée (Scrum Master)
-* Montenegro, Jonathan
-* Coronel, Ediberto
+* Sanchez, Samira Ramas: samirasanchez, samirasanchez-nueva
+* Mingorance, Desirée (Scrum Master) Ramas: desimingo
+* Montenegro, Jonathan Ramas: jonatan-montenegro, jonatan-montenegro-angular-2023, jonatanbranch
+* Coronel, Ediberto Ramas: ediberto, ediberto-nueva
 
 Ex participantes
 * Cesaretti, Nicolas Baja: 10/10/2022
