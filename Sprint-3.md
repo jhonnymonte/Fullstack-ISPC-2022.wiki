@@ -13,4 +13,4 @@ Encuentros Sprint 3
 ### 3/06 
 * Se comprueba que todo funcione bien y que se cumplan las rúbricas para grabar el demo de la Review del cierre de Sprint.
 
-[[Demo Connect Salud: Review de Sprint 3]]
+[Demo Connect Salud: Review de Sprint 3]
