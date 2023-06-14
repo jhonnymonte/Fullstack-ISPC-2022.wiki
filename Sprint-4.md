@@ -1,0 +1,13 @@
+Encuentros Sprint 4
+
+### 07/06
+* Dividimos tareas del backend y el frontend con respecto al Sprint 4
+* Jonathan se encargará de la Api de mercadopago, Samira, Ediberto y Desirée realizarán el front, luego se conectará todo.
+
+
+### 12/06
+* Se trabaja con Boostrap en el front del formulario de pago.
+
+### 16/06 
+* Se comprueba que todo funcione bien y que se cumplan las rúbricas para grabar el demo de la Review del cierre de Sprint.
+
