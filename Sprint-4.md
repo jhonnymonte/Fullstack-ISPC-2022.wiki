@@ -7,6 +7,7 @@ Encuentros Sprint 4
 
 ### 12/06
 * Se trabaja con Boostrap en el front del formulario de pago.
+* Se actualiza documentación IEEE830 - tablero Kanban (project) y Wiki.
 
 ### 16/06 
 * Se comprueba que todo funcione bien y que se cumplan las rúbricas para grabar el demo de la Review del cierre de Sprint.
