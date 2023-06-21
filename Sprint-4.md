@@ -12,3 +12,5 @@ Encuentros Sprint 4
 ### 16/06 
 * Se comprueba que todo funcione bien y que se cumplan las rúbricas para grabar el demo de la Review del cierre de Sprint.
 
+https://github.com/jhonnymonte/Fullstack-ISPC-2022/wiki/Demo-Connect-Salud:--Review-de-Sprint-3
+
