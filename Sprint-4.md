@@ -13,7 +13,9 @@ Encuentros Sprint 4
 * Se crean componentes y servicios para el perfil de usuario.
 * Se crea fomulario de pago y Api mercadopago
 * Se realizan pruebas y correcciones
+
+### 18/06 
 * Se comprueba que todo funcione bien y que se cumplan las rúbricas para grabar el demo de la Review del cierre de Sprint.
 
-https://www.youtube.com/watch?v=qdqYggim4Mk
+https://youtu.be/__wubniZu_Y
 
